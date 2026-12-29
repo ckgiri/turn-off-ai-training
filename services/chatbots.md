@@ -1,4 +1,4 @@
-# Chatbots and assistants
+# How to stop ChatGPT, Gemini, Claude and other chatbots from training on your chats
 
 [Back to the start](../README.md)
 

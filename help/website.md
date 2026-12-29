@@ -1,4 +1,4 @@
-# Keep AI training off your website
+# How to stop AI from training on your website
 
 [Back to the start](../README.md)
 

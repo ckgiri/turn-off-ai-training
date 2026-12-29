@@ -1,4 +1,4 @@
-# Blogs, websites and creators
+# How to stop AI training on Medium, Substack, Squarespace and other creator sites
 
 [Back to the start](../README.md)
 

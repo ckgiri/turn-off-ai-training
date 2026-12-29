@@ -1,4 +1,4 @@
-# Write to a company
+# How to ask a company not to train AI on your data
 
 [Back to the start](../README.md)
 

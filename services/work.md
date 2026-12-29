@@ -1,4 +1,4 @@
-# Work, code and writing
+# How to opt out of AI training in Slack, Adobe, Canva and other work apps
 
 [Back to the start](../README.md)
 

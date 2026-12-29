@@ -1,4 +1,4 @@
-# Social media and dating
+# How to stop LinkedIn, Facebook, X and other social media from training AI on your posts
 
 [Back to the start](../README.md)
 

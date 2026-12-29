@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Turn Off AI Training: 47 services, step by step" width="100%"></p>
 
-<h1 align="center">How do I stop AI from learning from my data?</h1>
+<h1 align="center">How to stop AI from training on your data</h1>
 
-<p align="center">Many apps use your chats, posts and files to train AI until you say no. Here is where to say no.</p>
+<p align="center">Many apps use your chats, posts and files to train AI until you say no.<br>Here is where to say no in ChatGPT, Gemini, LinkedIn, Instagram and 43 more services.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
@@ -163,6 +163,12 @@ This project has no connection to any of these companies.
 - [Meta: training AI with posts from people in the EU](https://about.fb.com/news/2025/04/making-ai-work-harder-for-europeans/) (updated March 2026)
 
 </details>
+
+## More free guides
+
+- [How to save AI tokens](https://github.com/ckgiri/how-to-save-ai-tokens): 59 tips for Claude Code, Cursor and ChatGPT
+- [AI agent disasters](https://github.com/ckgiri/ai-agent-disasters): 40 true stories with sources
+- [Cancel any subscription](https://github.com/ckgiri/cancel-any-subscription): steps for 103 services
 
 ## Help keep it right
 

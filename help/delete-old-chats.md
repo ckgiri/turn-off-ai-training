@@ -1,4 +1,4 @@
-# Delete old chats
+# How to delete old chats in ChatGPT, Claude and Gemini
 
 [Back to the start](../README.md)
 

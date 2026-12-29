@@ -1,4 +1,4 @@
-# Health, travel and daily life
+# How to opt out of AI training in Airbnb, Strava and Samsung Health
 
 [Back to the start](../README.md)
 
