@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" alt="Turn Off AI Training: 41 services, step by step" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Turn Off AI Training: 47 services, step by step" width="100%"></p>
 
 <h1 align="center">How do I stop AI from learning from my data?</h1>
 
-<p align="center">Your chats, posts, photos and files can be used to train AI. Many services do this until you say no. Here is where to say no.</p>
+<p align="center">Many apps use your chats, posts and files to train AI until you say no. Here is where to say no.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
@@ -12,7 +12,9 @@
 
 ## Start here
 
-Do the ones you use. Each takes about a minute.
+1. Pick the services you use.
+2. Follow the steps. Each takes about a minute.
+3. [Delete old chats](help/delete-old-chats.md) that you do not need.
 
 | Service | Where to turn it off | Good to know |
 |---|---|---|
@@ -29,7 +31,26 @@ Do the ones you use. Each takes about a minute.
 
 > **Do it today.** The switch works for new data. What an AI has already learned cannot be taken out again.
 
-**Jump to:** [All 41 services](#all-41-services) · [No way to say no](#services-with-no-switch) · [My website](help/website.md) · [Write to a company](help/write-to-them.md)
+| I want to | Go to |
+|---|---|
+| Find another service | [All 47 services](#all-47-services) |
+| Know what AI training is | [In simple words](#what-is-ai-training) |
+| Delete old chats, or chat without a trace | [Delete old chats](help/delete-old-chats.md) |
+| Protect my blog or website | [My website](help/website.md) |
+| Write to a company | [Messages to copy](help/write-to-them.md) |
+
+## What is AI training?
+
+An AI learns from huge amounts of text, pictures and sound. Companies often take part of that from their own users. Your words become examples the AI learns from.
+
+Most of the time nobody can look you up in it. The risk is small but real: an AI can sometimes repeat things it has seen. That is why private things should stay out.
+
+| What you do | What may be used |
+|---|---|
+| Chat with an AI | Your questions, the answers, files and photos you add |
+| Post on social media | Public posts, photos, videos and comments |
+| Work in an app | Text you write, designs, code |
+| Run a website | Every page that is open to the public |
 
 ## What the switch does
 
@@ -41,21 +62,28 @@ Do the ones you use. Each takes about a minute.
 
 **Thumbs up and thumbs down are a trap.** In ChatGPT and Claude, a click on them can send that whole chat to training, even when the switch is off.
 
-## All 41 services
+## All 47 services
 
 Press <kbd>Ctrl</kbd> + <kbd>F</kbd> (<kbd>⌘</kbd> + <kbd>F</kbd> on a Mac) and type the name. Click a name for the steps.
 
 | Group | On until you say no | Other |
 |---|---|---|
-| **[Chatbots and assistants](services/chatbots.md)** | [Character.AI](services/chatbots.md#characterai), [ChatGPT](services/chatbots.md#chatgpt), [Copilot (Microsoft)](services/chatbots.md#copilot-microsoft), [DeepSeek](services/chatbots.md#deepseek), [Gemini (Google)](services/chatbots.md#gemini-google), [Mistral](services/chatbots.md#mistral), [Perplexity](services/chatbots.md#perplexity) | [Alexa](services/chatbots.md#alexa) (?), [Claude](services/chatbots.md#claude) (your choice), [Siri](services/chatbots.md#siri) (off) |
-| **[Social media and dating](services/social.md)** | [Facebook and Instagram](services/social.md#facebook-and-instagram), [Grindr](services/social.md#grindr), [LinkedIn](services/social.md#linkedin), [Pinterest](services/social.md#pinterest), [Snapchat](services/social.md#snapchat), [TikTok](services/social.md#tiktok), [X and Grok](services/social.md#x-and-grok) | [Discord](services/social.md#discord) (?), [Quora](services/social.md#quora) (?), [Tumblr](services/social.md#tumblr) (?), [Twitch](services/social.md#twitch) (?) |
-| **[Work, code and writing](services/work.md)** | [Atlassian (Jira, Confluence)](services/work.md#atlassian-jira-confluence), [Cursor](services/work.md#cursor), [Figma](services/work.md#figma), [GitHub Copilot](services/work.md#github-copilot), [Grammarly](services/work.md#grammarly), [Zapier](services/work.md#zapier) | [Adobe](services/work.md#adobe) (?), [Canva](services/work.md#canva) (?), [Slack](services/work.md#slack) (off), [Upwork](services/work.md#upwork) (?) |
-| **[Blogs, websites and creators](services/creators.md)** | [Squarespace](services/creators.md#squarespace), [Substack](services/creators.md#substack), [Wix](services/creators.md#wix) | [Medium](services/creators.md#medium) (partly), [Skillshare teachers](services/creators.md#skillshare-teachers) (?), [Udemy teachers](services/creators.md#udemy-teachers) (?), [WordPress.com](services/creators.md#wordpresscom) (?) |
+| **[Chatbots and assistants](services/chatbots.md)** | [Character.AI](services/chatbots.md#characterai), [ChatGPT](services/chatbots.md#chatgpt), [Copilot (Microsoft)](services/chatbots.md#copilot-microsoft), [DeepSeek](services/chatbots.md#deepseek), [Gemini (Google)](services/chatbots.md#gemini-google), [Mistral](services/chatbots.md#mistral), [Perplexity](services/chatbots.md#perplexity) | [Alexa](services/chatbots.md#alexa) (?), [Claude](services/chatbots.md#claude) (your choice), [Siri](services/chatbots.md#siri) (partly) |
+| **[Social media and dating](services/social.md)** | [Facebook and Instagram](services/social.md#facebook-and-instagram), [Grindr](services/social.md#grindr), [LinkedIn](services/social.md#linkedin), [Pinterest](services/social.md#pinterest), [Quora](services/social.md#quora), [Snapchat](services/social.md#snapchat), [TikTok](services/social.md#tiktok), [X and Grok](services/social.md#x-and-grok) | [Discord](services/social.md#discord) (?), [Tumblr](services/social.md#tumblr) (?), [Twitch](services/social.md#twitch) (?) |
+| **[Work, code and writing](services/work.md)** | [Atlassian (Jira, Confluence)](services/work.md#atlassian-jira-confluence), [ElevenLabs](services/work.md#elevenlabs), [Figma](services/work.md#figma), [GitHub Copilot](services/work.md#github-copilot), [Grammarly](services/work.md#grammarly), [HubSpot](services/work.md#hubspot), [Zapier](services/work.md#zapier) | [Adobe](services/work.md#adobe) (?), [Canva](services/work.md#canva) (?), [Cursor (now Grok Build)](services/work.md#cursor-now-grok-build) (?), [Read AI](services/work.md#read-ai) (off), [Slack](services/work.md#slack) (off), [Upwork](services/work.md#upwork) (?) |
+| **[Blogs, websites and creators](services/creators.md)** | [Squarespace](services/creators.md#squarespace), [Substack](services/creators.md#substack), [Wix](services/creators.md#wix) | [ArtStation](services/creators.md#artstation) (off), [DeviantArt](services/creators.md#deviantart) (off), [Medium](services/creators.md#medium) (partly), [Skillshare teachers](services/creators.md#skillshare-teachers) (?), [Udemy teachers](services/creators.md#udemy-teachers) (?), [WordPress.com](services/creators.md#wordpresscom) (?), [YouTube channels](services/creators.md#youtube-channels) (off) |
 | **[Health, travel and daily life](services/life.md)** | [Strava](services/life.md#strava) | [Airbnb](services/life.md#airbnb) (?), [Samsung Health](services/life.md#samsung-health) (?) |
 
 **(?)** means we found no clear answer about how it is set at first.
 
 Something missing? [Ask us to add it](https://github.com/ckgiri/turn-off-ai-training/issues/new).
+
+## Did it work?
+
+- **Close the settings and open them again.** The switch should still be off.
+- **Read the words next to it.** Some work the other way round. In Cursor, Privacy Mode has to be on. On Tumblr, "Prevent third-party sharing" has to be on.
+- **Do it on your other accounts too.**
+- **Look again after big updates.** Menus change, and new switches may be on.
 
 ## Services with no switch
 
@@ -74,12 +102,14 @@ You do not have to change anything here. This is what the companies say. Nobody 
 | [Notion](https://www.notion.com/help/notion-ai-security-practices) | Neither Notion nor its AI partners train on your data by default |
 | [Zoom](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057861) | No training on customer content unless the customer agrees |
 | [Evernote](https://help.evernote.com/hc/en-us/articles/45353174499475-Evernote-s-AI-Features-FAQ) | Your notes are not used, and partners may not use them |
+| [Duck.ai](https://duckduckgo.com/duckai/privacy-terms) | The AI companies behind it agreed not to use your chats to improve their models |
+| [Lumo by Proton](https://proton.me/support/lumo-privacy) | Your chats are not used to train AI |
 | [Vimeo](https://help.vimeo.com/hc/en-us/articles/34151271909777-Will-Vimeo-use-my-videos-to-train-generative-AI-models) | No training on your videos without your clear yes |
 
 ## Five habits that help
 
 1. **Never paste secrets.** No passwords, ID numbers, health records or client files.
-2. **Use temporary chats** for private questions. ChatGPT has Temporary Chat, Claude has incognito chats.
+2. **Use temporary chats** for private questions. ChatGPT and Claude [both have them](help/delete-old-chats.md#chat-without-saving-it).
 3. **Look again twice a year.** New settings are often on when they appear.
 4. **Check each account.** The switch on your private account does nothing for your second one.
 5. **Set social accounts to private** if you do not need strangers to see them.
@@ -118,7 +148,7 @@ Ask your company which account to use. Business accounts usually have better rul
 
 ## How this was checked
 
-Checked on **29 December 2026**. For 22 of the 41 services, the steps come from the company's own help page, opened that day. For the other 19, we have not checked the company's own page yet. Those steps come from a guide by Proton, EFF or others, from a community forum, or from search results. Each of those entries names its source.
+Checked on **29 December 2026**. For 28 of the 47 services, the steps come from the company's own help page, opened that day. For the other 19, we have not checked the company's own page yet. Those steps come from a guide by Proton, EFF or others, from a community forum, or from search results. Each of those entries names its source.
 
 Settings move often. If something looks different, trust the app and [tell us](https://github.com/ckgiri/turn-off-ai-training/issues/new).
 

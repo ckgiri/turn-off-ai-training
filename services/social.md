@@ -8,7 +8,19 @@
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** User Settings → Data & Privacy → switch off Use Data to Improve Discord.
+**Steps**
+
+*Computer*
+
+1. User Settings
+2. Data & Privacy
+3. Switch off Use Data to Improve Discord
+
+*Phone*
+
+1. Settings
+2. Data & Privacy
+3. The same switch
 
 **What changes:** What they collected before can still be used.
 
@@ -20,7 +32,15 @@
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Facebook app → profile icon → Settings & privacy → [Privacy Center](https://www.facebook.com/privacy/center/) → AI at Meta → your right to object → fill in the form.
+**Steps**
+
+1. Facebook app
+2. Profile icon
+3. Settings & privacy
+4. [Privacy Center](https://www.facebook.com/privacy/center/)
+5. AI at Meta
+6. Your right to object
+7. Fill in the form
 
 **What changes:** Only future use.
 
@@ -32,7 +52,11 @@ Source: [DeleteMe](https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-o
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Privacy Settings → AI Technology Controls → switch off Enable gAI Features. Check the Special Category Data box there too.
+**Steps**
+
+1. Privacy Settings
+2. AI Technology Controls
+3. Switch off Enable gAI Features. Check the Special Category Data box there too
 
 **Watch out:** There are two choices. One is for age, photos and taps, which is on. The other is for chats and exact location, which needs your yes.
 
@@ -42,7 +66,10 @@ Source: [DeleteMe](https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-o
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** [Open the setting](https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement) → switch it off.
+**Steps**
+
+1. [Open the setting](https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement)
+2. Switch it off
 
 **What changes:** Only future training. What was learned stays.
 
@@ -54,7 +81,21 @@ Source: [DeleteMe](https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-o
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Settings → Privacy and data → untick Use your data to train Pinterest Canvas → Save.
+**Steps**
+
+*Computer*
+
+1. More options (bottom left)
+2. Settings
+3. Privacy and data
+4. Untick Use your data to train Pinterest Canvas
+5. Save
+
+*Phone*
+
+1. Profile picture
+2. Privacy and data
+3. The same switch
 
 **Watch out:** Accounts of people under 18 are opted out already.
 
@@ -62,17 +103,30 @@ Source: [DeleteMe](https://joindeleteme.com/ai-privacy-settings/how-to-opt-out-o
 
 ## Quora
 
-**Uses your data for AI?** Not clear.
+**Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Settings → Privacy → switch off Allow large language models to be trained on your content.
+**Steps**
 
-Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked the company's own page yet.
+1. Settings
+2. Privacy
+3. Switch off Allow large language models to be trained on your content
+
+**What changes:** What an AI has already learned stays.
+
+**Watch out:** Quora says it does not train on answers, posts or comments right now. The switch covers you if that changes.
+
+Source: [Quora help page through search](https://help.quora.com/hc/en-us/articles/15205064557844-Can-I-opt-out-of-having-my-Quora-content-used-to-train-LLMs). We have not checked the company's own page yet.
 
 ## Snapchat
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Settings → Privacy Control → Manage My Information → switch off training on your public content.
+**Steps**
+
+1. Settings
+2. Privacy Control
+3. Manage My Information
+4. Switch off training on your public content
 
 **What changes:** Only future training. What was learned stays.
 
@@ -84,7 +138,9 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** There is a request form in the app's privacy pages. No simple switch.
+**Steps**
+
+There is a request form in the app's privacy pages. No simple switch.
 
 **What changes:** Only future use.
 
@@ -96,17 +152,37 @@ Source: [Surfshark](https://surfshark.com/research/chart/social-media-ai-trainin
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** Blog settings → Visibility → switch on Prevent third-party sharing.
+**Steps**
 
-**Watch out:** Do this for every blog you have.
+*Computer*
 
-Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked the company's own page yet.
+1. Settings
+2. Your blog
+3. Visibility
+4. Switch on Prevent third-party sharing
+
+*Phone*
+
+1. Account icon
+2. Your blog
+3. Gear icon
+4. Visibility
+5. The same switch
+
+**Watch out:** Do this for every blog you have. It stops sharing with partners that train AI. The page does not say what Tumblr itself does.
+
+[Official help page](https://help.tumblr.com/privacy-options/)
 
 ## Twitch
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** Profile → Settings → Security and Privacy → untick Training for Generative AI.
+**Steps**
+
+1. Profile
+2. Settings
+3. Security and Privacy
+4. Untick Training for Generative AI
 
 Source: [EFF](https://www.eff.org/pages/i-want-opt-out-ai-tools-or-training-made-big-tech). We have not checked the company's own page yet.
 
@@ -114,7 +190,13 @@ Source: [EFF](https://www.eff.org/pages/i-want-opt-out-ai-tools-or-training-made
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Settings → Privacy & Safety → Data sharing and personalization → Grok & Third-party Collaborators → untick the boxes.
+**Steps**
+
+1. Settings
+2. Privacy & Safety
+3. Data sharing and personalization
+4. Grok & Third-party Collaborators
+5. Untick the boxes
 
 **Watch out:** You can still use Grok. A private account also keeps your posts out.
 

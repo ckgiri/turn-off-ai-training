@@ -8,7 +8,14 @@
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** Alexa app → More → Alexa Privacy → Manage Your Alexa Data → Help Improve Alexa → switch off Use of Voice Recordings.
+**Steps**
+
+1. Alexa app
+2. More
+3. Alexa Privacy
+4. Manage Your Alexa Data
+5. Help Improve Alexa
+6. Switch off Use of Voice Recordings
 
 Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked the company's own page yet.
 
@@ -16,7 +23,21 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** App: Settings → Data & Privacy → switch off Improve the Model for Everyone. Web: Settings → Account → Manage Account & Data → Model Improvement.
+**Steps**
+
+*App*
+
+1. Settings
+2. Data & Privacy
+3. Switch off Improve the Model for Everyone
+
+*Web*
+
+1. Settings
+2. Account
+3. Manage Account & Data
+4. Model Improvement
+5. The same switch
 
 **What changes:** New chats are not used.
 
@@ -28,7 +49,20 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** [Data controls](https://chatgpt.com/settings/data-controls) → switch off Improve the model for everyone.
+**Steps**
+
+*Computer*
+
+1. Open [Data controls](https://chatgpt.com/settings/data-controls)
+2. Switch off Improve the model for everyone
+
+*Phone*
+
+1. Open the sidebar
+2. Profile icon
+3. Settings
+4. Data controls
+5. The same switch
 
 **What changes:** New chats are not used. Your chat history stays.
 
@@ -40,9 +74,12 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** It depends on your setting, so have a look.
 
-**Turn it off:** [Privacy settings](https://claude.ai/settings/data-privacy-controls) → switch off Help Improve our AI models.
+**Steps**
 
-**What changes:** New chats and coding sessions are not used. Training that has already started keeps your data.
+1. [Privacy settings](https://claude.ai/settings/data-privacy-controls)
+2. Switch off Help Improve our AI models
+
+**What changes:** New chats and coding sessions are not used. Training that has already started keeps your data. With the switch on, chats may be kept for up to 5 years.
 
 **Watch out:** A thumbs up or down stores that whole chat and may be used. Chats flagged for safety can be used too.
 
@@ -52,7 +89,24 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** copilot.com → profile icon → your name → Privacy → switch off training on conversations and training on voice.
+**Steps**
+
+*Computer*
+
+1. copilot.com
+2. Profile icon
+3. Your name
+4. Privacy
+5. Switch off training on conversations
+6. Switch off training on voice
+
+*Phone*
+
+1. Menu
+2. Profile icon
+3. Account
+4. Privacy
+5. The same two switches
 
 **What changes:** Only future chats.
 
@@ -64,11 +118,17 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** chat.deepseek.com → three dots next to your profile → Settings → Data → switch off Improve the model for everyone.
+**Steps**
+
+1. chat.deepseek.com
+2. Three dots next to your profile
+3. Settings
+4. Data
+5. Switch off Improve the model for everyone
 
 **What changes:** Only future chats.
 
-**Watch out:** For old chats, write to privacy@deepseek.com. Your data is stored in China.
+**Watch out:** No such switch in your app? DeepSeek's [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) lets you say no by email: privacy@deepseek.com. Your data is stored in China.
 
 Source: [mePrism](https://meprism.com/opt-out-guides/blog/deepseek-ai-model-training-opt-out). We have not checked the company's own page yet.
 
@@ -76,7 +136,13 @@ Source: [mePrism](https://meprism.com/opt-out-guides/blog/deepseek-ai-model-trai
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** gemini.google.com → Settings → Gemini History → untick Chat content including text & uploads → Turn off.
+**Steps**
+
+1. gemini.google.com
+2. Settings
+3. Gemini History
+4. Untick Chat content including text & uploads
+5. Turn off
 
 **Watch out:** Audio and Gemini Live have their own boxes. They are off at first. Feedback you send is still used, and chats a person has reviewed are kept up to 3 years.
 
@@ -86,7 +152,21 @@ Source: [mePrism](https://meprism.com/opt-out-guides/blog/deepseek-ai-model-trai
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** admin.mistral.ai → Manage → Vibe → Privacy → switch off Allow your interactions to be used to train our models. Phone: Settings → Data & Account Controls → untick Enable data sharing.
+**Steps**
+
+*Computer*
+
+1. admin.mistral.ai
+2. Manage
+3. Vibe
+4. Privacy
+5. Switch off Allow your interactions to be used to train our models
+
+*Phone*
+
+1. Settings
+2. Data & Account Controls
+3. Untick Enable data sharing
 
 **Watch out:** The switch for the API is a different one.
 
@@ -96,7 +176,11 @@ Source: [mePrism](https://meprism.com/opt-out-guides/blog/deepseek-ai-model-trai
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** [Preferences](https://www.perplexity.ai/account/preferences) → Artificial Intelligence → switch off AI data retention.
+**Steps**
+
+1. [Preferences](https://www.perplexity.ai/account/preferences)
+2. Artificial Intelligence
+3. Switch off AI data retention
 
 **What changes:** Only new data. What was already collected for training stays there.
 
@@ -106,10 +190,15 @@ Source: [mePrism](https://meprism.com/opt-out-guides/blog/deepseek-ai-model-trai
 
 ## Siri
 
-**Uses your data for AI?** No, not unless you agree.
+**Uses your data for AI?** Partly.
 
-**Turn it off:** Settings → Privacy & Security → Analytics & Improvements → check that Improve Siri & Dictation is off.
+**Steps**
 
-**Watch out:** You only take part if you said yes.
+1. Settings
+2. Privacy & Security
+3. Analytics & Improvements
+4. Switch off Improve Siri & Dictation (or Improve Siri & Apple Intelligence)
 
-Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked the company's own page yet.
+**Watch out:** This switch is about recordings of your voice. They are only kept if you said yes. Apple also keeps some details of your requests for up to 2 years to improve Siri, and its page does not say that the switch stops this.
+
+[Official help page](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)

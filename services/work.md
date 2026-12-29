@@ -2,13 +2,16 @@
 
 [Back to the start](../README.md)
 
-**On this page:** [Adobe](#adobe) · [Atlassian (Jira, Confluence)](#atlassian-jira-confluence) · [Canva](#canva) · [Cursor](#cursor) · [Figma](#figma) · [GitHub Copilot](#github-copilot) · [Grammarly](#grammarly) · [Slack](#slack) · [Upwork](#upwork) · [Zapier](#zapier)
+**On this page:** [Adobe](#adobe) · [Atlassian (Jira, Confluence)](#atlassian-jira-confluence) · [Canva](#canva) · [Cursor (now Grok Build)](#cursor-now-grok-build) · [ElevenLabs](#elevenlabs) · [Figma](#figma) · [GitHub Copilot](#github-copilot) · [Grammarly](#grammarly) · [HubSpot](#hubspot) · [Read AI](#read-ai) · [Slack](#slack) · [Upwork](#upwork) · [Zapier](#zapier)
 
 ## Adobe
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** [account.adobe.com/privacy](https://account.adobe.com/privacy) → switch off Content analysis for product improvement.
+**Steps**
+
+1. [account.adobe.com/privacy](https://account.adobe.com/privacy)
+2. Switch off Content analysis for product improvement
 
 **Watch out:** Business and school accounts are opted out already.
 
@@ -18,7 +21,12 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Atlassian Administration → Security → Data contribution → switch it off.
+**Steps**
+
+1. Atlassian Administration
+2. Security
+3. Data contribution
+4. Switch it off
 
 **Watch out:** Only an admin can do this.
 
@@ -28,29 +36,62 @@ Source: [Atlassian's community forum](https://community.atlassian.com/forums/Con
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** Your account → Privacy controls → switch off the AI options.
+**Steps**
+
+1. Your account
+2. Privacy controls
+3. Switch off the AI options
 
 **Watch out:** There are two of them.
 
 Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked the company's own page yet.
 
-## Cursor
+## Cursor (now Grok Build)
 
-**Uses your data for AI?** Yes, until you say no.
+**Uses your data for AI?** Not clear.
 
-**Turn it off:** Cursor Settings (Ctrl or Cmd + Shift + J) → General → switch on Privacy Mode.
+**Steps**
+
+1. Press Ctrl + Shift + J (Cmd on a Mac)
+2. General
+3. Switch on Privacy Mode
 
 **What changes:** Your code is not used for training while it is on.
 
-**Watch out:** On team plans it is already on.
+**Watch out:** This one works the other way round: Privacy Mode has to be **on**. With it off, your code and prompts may be used. Team plans have it on already.
 
-Source: [Cursor help page through search](https://cursor.com/help/security-and-privacy/privacy). We have not checked the company's own page yet.
+[Official help page](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+
+## ElevenLabs
+
+**Uses your data for AI?** Yes, until you say no.
+
+**Steps**
+
+1. Your account
+2. Terms and Privacy
+3. Data use
+4. Opt out of training
+
+**What changes:** Only what you make after that.
+
+**Watch out:** You have no account, but your voice is on there? There is a form for you in the privacy policy.
+
+[Official help page](https://elevenlabs.io/privacy-policy)
 
 ## Figma
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** All Folders → next to your team name → View settings → Settings → AI → Manage AI settings → switch off Content training.
+**Steps**
+
+1. All Folders
+2. Next to your team name
+3. View settings
+4. Settings
+5. AI
+6. Manage AI settings
+7. Switch off Content training
 
 **What changes:** Only new files and edits.
 
@@ -62,7 +103,13 @@ Source: [Cursor help page through search](https://cursor.com/help/security-and-p
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Profile picture → Settings → Copilot → Allow GitHub to use my data for AI model training → Disabled.
+**Steps**
+
+1. Profile picture
+2. Settings
+3. Copilot
+4. Allow GitHub to use my data for AI model training
+5. Disabled
 
 **Watch out:** On since 24 April 2026 for Free, Pro, Pro+ and Max. Business, Enterprise and free education accounts are not used.
 
@@ -72,17 +119,52 @@ Source: [Cursor help page through search](https://cursor.com/help/security-and-p
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** [Privacy settings](https://account.grammarly.com/security/privacy) → switch off Data Training.
+**Steps**
+
+1. [Privacy settings](https://account.grammarly.com/security/privacy)
+2. Switch off Data Training
 
 **Watch out:** Education and Enterprise accounts are off already.
 
 [Official help page](https://support.grammarly.com/hc/en-us/articles/25555503115277-Data-Training-Control)
 
+## HubSpot
+
+**Uses your data for AI?** Yes, until you say no.
+
+**Steps**
+
+1. Account settings
+2. AI
+3. Switch off AI Model Training
+
+**What changes:** Only new data.
+
+**Watch out:** Only a Super Admin can do this. Data enrichment is another switch, so check that too.
+
+Source: [HubSpot help page through search](https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data). We have not checked the company's own page yet.
+
+## Read AI
+
+**Uses your data for AI?** No, not unless you agree.
+
+**Steps**
+
+1. Account Settings
+2. Advanced
+3. Check that training is off
+
+**Watch out:** Your meetings are only used if you said yes.
+
+Source: [Read AI help page through search](https://support.read.ai/hc/en-us/articles/52055801266579-What-Does-Read-AI-Do-With-My-Data). We have not checked the company's own page yet.
+
 ## Slack
 
 **Uses your data for AI?** No, not unless you agree.
 
-**Turn it off:** The workspace owner writes to feedback@slack.com with the subject "Slack global model opt-out request".
+**Steps**
+
+The workspace owner writes to feedback@slack.com with the subject "Slack global model opt-out request".
 
 **Watch out:** Slack says it does not train generative AI on your messages without a yes. This request is for smaller models, such as search and emoji suggestions.
 
@@ -92,7 +174,20 @@ Source: [Cursor help page through search](https://cursor.com/help/security-and-p
 
 **Uses your data for AI?** Not clear.
 
-**Turn it off:** Freelancers: Account settings → Profile settings → AI preferences → Change preference. Clients: Account settings → My info → AI preferences.
+**Steps**
+
+*Freelancers*
+
+1. Account settings
+2. Profile settings
+3. AI preferences
+4. Change preference
+
+*Clients*
+
+1. Account settings
+2. My info
+3. AI preferences
 
 **What changes:** What you shared while it was on can still be used.
 
@@ -104,7 +199,9 @@ Source: [Cursor help page through search](https://cursor.com/help/security-and-p
 
 **Uses your data for AI?** Yes, until you say no.
 
-**Turn it off:** Fill in the opt-out form that is linked in the guide.
+**Steps**
+
+Fill in the opt-out form that is linked in the guide.
 
 **Watch out:** Enterprise accounts are not used.
 
