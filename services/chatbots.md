@@ -64,6 +64,8 @@ Source: [Proton](https://proton.me/lumo/ai/opt-out-of-ai). We have not checked t
 4. Data controls
 5. The same switch
 
+Checked on Android, December 2026.
+
 **What changes:** New chats are not used. Your chat history stays.
 
 **Watch out:** A thumbs up or down can send that whole chat to training. Voice has its own switch. Business, Enterprise and Edu accounts are not used by default.
